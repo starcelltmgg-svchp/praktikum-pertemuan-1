@@ -1,0 +1,6 @@
+print("hello world")
+print("Muhammad Satria Adi Putra")
+print("2605060073")
+print("Temanggung,21 Februari 2005")
+print("laki-laki")
+print("Reballing IC CPU HP")
